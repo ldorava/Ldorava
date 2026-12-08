@@ -201,8 +201,8 @@
       "price": 75000,
       "variants": [],
       "discount": 0,
-      "stock": 1,
-      "inStock": true
+      "stock": null,
+      "inStock": false
     },
     {
       "id": "pmwoxag028gf",
