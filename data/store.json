@@ -187,8 +187,8 @@
       "price": 100000,
       "variants": [],
       "discount": 10,
-      "stock": 1,
-      "inStock": true
+      "stock": null,
+      "inStock": false
     },
     {
       "id": "pmwox7wcg0ro",
