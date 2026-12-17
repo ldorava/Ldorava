@@ -256,8 +256,8 @@
       "image": "images/1795200317035.jpg",
       "price": 45000,
       "discount": 0,
-      "stock": 1,
-      "inStock": true,
+      "stock": null,
+      "inStock": false,
       "variants": []
     },
     {
@@ -298,8 +298,8 @@
       "image": "images/1795200702043.jpg",
       "price": 30000,
       "variants": [],
-      "stock": 1,
-      "inStock": true,
+      "stock": null,
+      "inStock": false,
       "discount": 0
     },
     {
